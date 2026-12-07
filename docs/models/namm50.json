@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T16:43:57Z",
+  "as_of": "2026-12-07T21:32:56Z",
   "model": "NAMM-50",
   "version": "v0.1-hotfix-av-fallback",
   "weights": {
@@ -9,6 +9,6 @@
     "CHINA": 0.0
   },
   "latest": {
-    "rows": 8322
+    "rows": 8323
   }
 }
